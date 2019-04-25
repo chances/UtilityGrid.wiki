@@ -5,7 +5,7 @@ Welcome to the UtilityGrid wiki!
 ### C#
 
 - [.NET Core Platform Conditional Compilation](https://blog.magnusmontin.net/2018/11/05/platform-conditional-compilation-in-net-core/) for doing the platform stuffs in [GraphicsDeviceUtils.cs](https://github.com/chances/UtilityGrid/blob/5364ae35bcc1d90a4b2ab798bc2aceaeffd55675/Game/GraphicsDeviceUtils.cs)
-- [C# CSG](https://github.com/praeclarum/Csg)
+- [Constructive Solid Geometry](https://github.com/praeclarum/Csg)
 
 ### Godot
 
