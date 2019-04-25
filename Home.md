@@ -2,6 +2,13 @@ Welcome to the UtilityGrid wiki!
 
 ## Helpful Links
 
+### C#
+
+- [.NET Core Platform Conditional Compilation](https://blog.magnusmontin.net/2018/11/05/platform-conditional-compilation-in-net-core/) for doing the platform stuffs in [GraphicsDeviceUtils.cs](https://github.com/chances/UtilityGrid/blob/5364ae35bcc1d90a4b2ab798bc2aceaeffd55675/Game/GraphicsDeviceUtils.cs)
+- [C# CSG](https://github.com/praeclarum/Csg)
+
+### Godot
+
 - [Trackball Camera](https://github.com/Goutte/godot-trackball-camera)
 - [Godot Pannable Camera](http://michaelb.org/godot-pannable-camera/)
 - [How to move forward](https://godotdevelopers.org/forum/discussion/18384/how-to-move-forward)
