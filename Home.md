@@ -11,6 +11,10 @@ Welcome to the UtilityGrid wiki!
     - https://github.com/mono/CppSharp/blob/master/docs/GeneratingBindings.md
     - https://sharpgentools.readthedocs.io/en/latest/getting-started.html
   - [Servo](https://github.com/servo/servo/issues/22681)
+- Native Integration
+  - mac OS:
+    - [VeldridNSViewExample](https://github.com/mellinoe/VeldridNSViewExample/blob/master/VeldridNSViewExample/ViewController.cs)
+  - Xamarin.Android
 
 ### JS
 
