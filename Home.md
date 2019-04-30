@@ -12,6 +12,10 @@ Welcome to the UtilityGrid wiki!
     - https://sharpgentools.readthedocs.io/en/latest/getting-started.html
   - [Servo](https://github.com/servo/servo/issues/22681)
 
+### JS
+
+- https://gfx-rs.github.io/2019/03/06/wgpu.html - WebGPU with reference implementations
+
 ### Godot
 
 - [Trackball Camera](https://github.com/Goutte/godot-trackball-camera)
