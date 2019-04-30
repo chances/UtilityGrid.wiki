@@ -15,6 +15,7 @@ Welcome to the UtilityGrid wiki!
 ### JS
 
 - https://gfx-rs.github.io/2019/03/06/wgpu.html - WebGPU with reference implementations
+- [WebIDL -> TypeScript](https://lists.w3.org/Archives/Public/public-nextweb/2013Jan/0137.html) - To convert WebGPU IDL to TS library
 
 ### Godot
 
