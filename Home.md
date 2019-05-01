@@ -8,6 +8,7 @@ Welcome to the UtilityGrid wiki!
 - [Constructive Solid Geometry](https://github.com/praeclarum/Csg)
 - GUIs:
   - [Avalonia SkiaSharp Renderer](https://github.com/AvaloniaUI/Avalonia)
+    - [Render to Bitmap](https://github.com/AvaloniaUI/Avalonia/issues/2464): I implement [`IRenderTargetBitmapImpl`](https://github.com/AvaloniaUI/Avalonia/blob/1f16de477e4317a125e85f16430457911df7f5b6/src/Avalonia.Visuals/Platform/IRenderTargetBitmapImpl.cs) that binds to a Veldrid Texture?
     - Calculating DPI
       - [mac OS](https://stackoverflow.com/questions/12589198/how-to-read-the-physical-screen-size-of-osx/12589799#12589799)
       - [Linux](https://stackoverflow.com/questions/2621439/how-to-get-screen-dpi-linux-mac-programatically)
