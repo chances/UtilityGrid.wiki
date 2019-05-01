@@ -14,6 +14,10 @@ Welcome to the UtilityGrid wiki!
 - Native Integration
   - mac OS:
     - [VeldridNSViewExample](https://github.com/mellinoe/VeldridNSViewExample/blob/master/VeldridNSViewExample/ViewController.cs)
+  - Windows
+    - Run game loop off the UI thread
+    - [UWP XAML SwapChainPanel](https://docs.microsoft.com/en-us/windows/uwp/gaming/directx-and-xaml-interop#swapchainpanel-and-gaming) (Works on Xbox, too! 😄)
+    - [SwapchainSource:CreateUwp()](https://github.com/mellinoe/veldrid/blob/a1861fc5589e5d1188e5032496378b93fee84f57/src/Veldrid/SwapchainSource.cs#L33)
   - Xamarin.Android
 
 ### JS
