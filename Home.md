@@ -8,6 +8,9 @@ Welcome to the UtilityGrid wiki!
 - [Constructive Solid Geometry](https://github.com/praeclarum/Csg)
 - GUIs:
   - [Avalonia SkiaSharp Renderer](https://github.com/AvaloniaUI/Avalonia)
+    - Calculating DPI
+      - [mac OS](https://stackoverflow.com/questions/12589198/how-to-read-the-physical-screen-size-of-osx/12589799#12589799)
+      - [Linux](https://stackoverflow.com/questions/2621439/how-to-get-screen-dpi-linux-mac-programatically)
   - [Ultralight](https://github.com/ultralight-ux/Ultralight)
     - https://github.com/mono/CppSharp/blob/master/docs/GeneratingBindings.md
     - https://sharpgentools.readthedocs.io/en/latest/getting-started.html
