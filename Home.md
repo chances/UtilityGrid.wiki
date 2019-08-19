@@ -19,6 +19,7 @@ Welcome to the UtilityGrid wiki!
 - Native Integration
   - mac OS:
     - [VeldridNSViewExample](https://github.com/mellinoe/VeldridNSViewExample/blob/master/VeldridNSViewExample/ViewController.cs)
+    - [VeldridView](https://github.com/equinox2k/VeldridPBR/blob/master/Veldrid.Mac/VeldridView.cs) (VeldridPBR)
   - Windows
     - [vulkan-test.exe](https://github.com/skeeto/vulkan-test) - Test for presence of Vulkan
     - Run game loop off the UI thread
