@@ -12,6 +12,10 @@ Welcome to the UtilityGrid wiki!
     - Calculating DPI
       - [mac OS](https://stackoverflow.com/questions/12589198/how-to-read-the-physical-screen-size-of-osx/12589799#12589799)
       - [Linux](https://stackoverflow.com/questions/2621439/how-to-get-screen-dpi-linux-mac-programatically)
+  - Examples shown with bgfx library
+    - [cetech](https://github.com/cyberegoorg/cetech) - "flat" buttons, tabs, panes, etc.
+    - [crown](https://github.com/dbartolini/crown) - better, "pretty" gradient buttons, tabs, panes
+    - [vg-renderer Vector Graphics](https://github.com/jdryg/vg-renderer#readme)
   - [Ultralight](https://github.com/ultralight-ux/Ultralight)
     - https://github.com/mono/CppSharp/blob/master/docs/GeneratingBindings.md
     - https://sharpgentools.readthedocs.io/en/latest/getting-started.html
